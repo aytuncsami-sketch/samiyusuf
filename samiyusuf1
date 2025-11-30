@@ -1,0 +1,75 @@
+#include <stdio.h>
+#include <math.h> // Matematiksel sabitler (pi, e) ve fonksiyonlar için (kullanılmasa da iyi bir alışkanlık)
+
+void sorular_ve_cevaplar() {
+    printf("============================================================\n");
+    printf("          MATEMATIK-1 DERSI ODEV SORU VE CEVAPLARI          \n");
+    printf("============================================================\n\n");
+
+    // 1. SORU
+    printf("1. Soru: f(x) = kubukok(x^2) - (1/kok(x)) fonksiyonunun turevi nedir?\n");
+    printf("   Cevap (f'(x)): (2 / (3 * kubukok(x))) + (1 / (2 * kok(x^3)))\n");
+    printf("   f'(x) = (2/3) * x^(-1/3) + (1/2) * x^(-3/2)\n");
+    printf("------------------------------------------------------------\n");
+
+    // 2. SORU
+    printf("2. Soru: x(t)=t^2+1, y(t)=t^3-t parametrik egri icin t=2 noktasinda dy/dx kactir?\n");
+    printf("   Cevap: 11 / 4\n");
+    printf("   (Islem: (3t^2 - 1) / (2t) ifadesinde t=2 konuldu.)\n");
+    printf("------------------------------------------------------------\n");
+
+    // 3. SORU
+    printf("3. Soru: f(x) = x^(cos(x)) fonksiyonunun turevi f'(x) nedir?\n");
+    printf("   Cevap (f'(x)): x^(cos(x)) * [ (cos(x)/x) - sin(x) * ln(x) ]\n");
+    printf("------------------------------------------------------------\n");
+
+    // 4. SORU
+    printf("4. Soru: f(x)=x^3-2x^2+x-5 egrisinin y=5x+10'a paralel tegetlerinin apsisler carpimi kactir?\n");
+    printf("   Cevap: -4 / 3\n");
+    printf("   (Denklem: 3x^2 - 4x - 4 = 0 kokler carpimi c/a.)\n");
+    printf("------------------------------------------------------------\n");
+
+    // 5. SORU
+    printf("5. Soru: f(x)=2x^3-3x^2-12x+5 fonksiyonunun [-2,3] araliginda alabilecegi en buyuk deger kactir?\n");
+    printf("   Cevap: 12\n");
+    printf("   (Kritik noktada f(-1) = 12.)\n");
+    printf("------------------------------------------------------------\n");
+
+    // 6. SORU
+    printf("6. Soru: f(x) = (x^2 + 1) / (x - 2) fonksiyonunun turevi nedir?\n");
+    printf("   Cevap (f'(x)): (x^2 - 4x - 1) / (x - 2)^2\n");
+    printf("------------------------------------------------------------\n");
+
+    // 7. SORU
+    printf("7. Soru: x(t)=t^2, y(t)=t^3-3t parametrik egri icin t=2 noktasinda teget egimi (dy/dx) kactir?\n");
+    printf("   Cevap: 9 / 4\n");
+    printf("   (Islem: (3t^2 - 3) / (2t) ifadesinde t=2 konuldu.)\n");
+    printf("------------------------------------------------------------\n");
+
+    // 8. SORU
+    printf("8. Soru: f(x) = x^(sin(x)) fonksiyonunun turevi nedir?\n");
+    printf("   Cevap (f'(x)): x^(sin(x)) * [ cos(x) * ln(x) + (sin(x)/x) ]\n");
+    printf("------------------------------------------------------------\n");
+
+    // 9. SORU
+    printf("9. Soru: y=6x^5-8x^4+2x^3-3x+5 fonksiyonunun 4. dereceden turevi nedir?\n");
+    printf("   Cevap (y^(4)): 720x - 192\n");
+    printf("------------------------------------------------------------\n");
+
+    // 10. SORU
+    printf("10. Soru: f(x) = e^x / (x+1) fonksiyonunun x=0 noktasindaki turevi nedir?\n");
+    printf("    Cevap: 0\n");
+    printf("    (Genel turev f'(x) = (x * e^x) / (x+1)^2 ifadesinde x=0 konuldu.)\n");
+    printf("============================================================\n");
+}
+
+int main() {
+    sorular_ve_cevaplar();
+    
+    // Dev-C++ konsolunun hemen kapanmaması için
+    printf("\nProgram sonlandi. Cikmak icin bir tusa basin...");
+    // getchar(); // Bu kısım Dev-C++'da bazen gerekli olmaz.
+    // getchar();
+    
+    return 0;
+}
